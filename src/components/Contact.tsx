@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { profile } from "@/data/content";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { Reveal } from "./Reveal";
-import { ResumeIcon } from "./ResumeIcon";
 
 export function Contact() {
   const { t } = useLanguage();
@@ -65,14 +64,6 @@ export function Contact() {
           <div className="btn-row mt-10">
             <a href={profile.emailHref} className="btn-primary btn-row-primary">
               {t.contact.sendEmail}
-            </a>
-            <a
-              href={profile.resumeHref}
-              download={profile.resumeFileName}
-              className="btn-ghost"
-            >
-              <ResumeIcon />
-              {t.contact.downloadResume}
             </a>
             <a href={profile.phoneHref} className="btn-ghost">
               {t.contact.callWhatsapp}

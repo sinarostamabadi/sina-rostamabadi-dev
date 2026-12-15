@@ -170,7 +170,7 @@ export const fa: Dictionary = {
     groups: [
       {
         title: "زبان‌ها",
-        items: ["TypeScript", "JavaScript", "SQL", "HTML / CSS"],
+        items: ["TypeScript", "JavaScript", "PHP", "SQL", "HTML / CSS"],
       },
       {
         title: "فرانت‌اند",
@@ -178,11 +178,11 @@ export const fa: Dictionary = {
       },
       {
         title: "بک‌اند",
-        items: ["NestJS", "Node.js", "Express", "REST APIs", "اعتبارسنجی DTO"],
+        items: ["NestJS", "Node.js", "Express", "Laravel", "REST APIs", "اعتبارسنجی DTO"],
       },
       {
         title: "داده",
-        items: ["SQL", "Prisma", "TypeORM", "Sequelize", "مدل‌های چندمستأجری"],
+        items: ["SQL", "Prisma", "TypeORM", "Sequelize", "Eloquent ORM", "مدل‌های چندمستأجری"],
       },
       {
         title: "موبایل",

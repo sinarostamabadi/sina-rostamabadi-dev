@@ -170,7 +170,7 @@ export const en: Dictionary = {
     groups: [
       {
         title: "Languages",
-        items: ["TypeScript", "JavaScript", "SQL", "HTML / CSS"],
+        items: ["TypeScript", "JavaScript", "PHP", "SQL", "HTML / CSS"],
       },
       {
         title: "Frontend",
@@ -178,11 +178,11 @@ export const en: Dictionary = {
       },
       {
         title: "Backend",
-        items: ["NestJS", "Node.js", "Express", "REST APIs", "DTO Validation"],
+        items: ["NestJS", "Node.js", "Express", "Laravel", "REST APIs", "DTO Validation"],
       },
       {
         title: "Data",
-        items: ["SQL", "Prisma", "TypeORM", "Sequelize", "Multi-tenant models"],
+        items: ["SQL", "Prisma", "TypeORM", "Sequelize", "Eloquent ORM", "Multi-tenant models"],
       },
       {
         title: "Mobile",

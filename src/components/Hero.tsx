@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { focusTags, profile } from "@/data/content";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { ResumeIcon } from "./ResumeIcon";
 import { TechTag } from "./TechIcon";
 
 export function Hero() {
@@ -103,14 +102,6 @@ export function Hero() {
                   <span className="btn-arrow" aria-hidden>
                     →
                   </span>
-                </a>
-                <a
-                  href={profile.resumeHref}
-                  download={profile.resumeFileName}
-                  className="btn-ghost"
-                >
-                  <ResumeIcon />
-                  {t.hero.downloadResume}
                 </a>
                 <a href="#contact" className="btn-ghost">
                   {t.hero.getInTouch}

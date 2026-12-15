@@ -170,7 +170,7 @@ export const tr: Dictionary = {
     groups: [
       {
         title: "Diller",
-        items: ["TypeScript", "JavaScript", "SQL", "HTML / CSS"],
+        items: ["TypeScript", "JavaScript", "PHP", "SQL", "HTML / CSS"],
       },
       {
         title: "Frontend",
@@ -178,11 +178,11 @@ export const tr: Dictionary = {
       },
       {
         title: "Backend",
-        items: ["NestJS", "Node.js", "Express", "REST APIs", "DTO Doğrulama"],
+        items: ["NestJS", "Node.js", "Express", "Laravel", "REST APIs", "DTO Doğrulama"],
       },
       {
         title: "Veri",
-        items: ["SQL", "Prisma", "TypeORM", "Sequelize", "Çok kiracılı modeller"],
+        items: ["SQL", "Prisma", "TypeORM", "Sequelize", "Eloquent ORM", "Çok kiracılı modeller"],
       },
       {
         title: "Mobil",

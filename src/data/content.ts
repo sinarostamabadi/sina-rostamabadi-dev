@@ -17,5 +17,7 @@ export const focusTags = [
   "NestJS",
   "TypeScript",
   "Node.js",
+  "PHP",
+  "Laravel",
   "REST APIs",
 ] as const;
